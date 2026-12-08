@@ -5,8 +5,7 @@
 * avocado
 * lime
 * salt
-* chilli
 
 ## Instructions
 
-An ill-considered change.
+1. Peel the avacados
