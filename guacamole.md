@@ -2,9 +2,10 @@
 
 ## Ingredients
 
-* avocado
-* lime
-* salt
+* Avocado
+* Lime
+* Salt
+* Chilli
 
 ## Instructions
 1. Peel the avacados.
